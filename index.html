@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMULARIO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form id="formulario">
+<div class="principal">
+<div class="cor">
+<h1>Criar Produto</h1>
+<p>preencha todos os campos</p>
+</div>
+<h3>Dados dos Produtos</h3>
+
+
+
+<div class="">
+    <label for="nome do produto" class="nome">Nome do produto</label>
+    <input type="text" class="bordas">
+
+</div>
+
+
+<div class="">
+    <label for="codigo" class="codigo">Código do produto</label>
+    <input type="number" name="codigo" id="number" class="bordas">
+
+</div>
+
+<div>
+<label for="email" class="email">Email do fornecedor</label>
+<input type="email" name="email" id="email" class="bordas">
+</div>
+
+<div>
+
+    <label for="numero" class="numero"> Telefone de contato</label>
+    <input type="tel" name="telefone" id="número" class="bordas">
+
+
+</div>
+
+
+<div>
+    <label for="busca" class="website">website do produto</label>
+    <input type="url" name="busca" id="web" class="bordas" >
+
+</div>
+
+<br>
+<div class="espaço"></div>
+<h3>Preços e quantidades</h3>
+
+
+<div class="preço">
+    <label for="preço">Preço (R$)</label> 
+    <input type="number" name="preço" id="preço" class="bordas"> 
+
+</div>
+
+<div class="estoque">
+    <label for="estoque"> Quantide em estoque</label>
+    <input type="number" name="quantidade" id="estoque" class="bordas">
+</div>
+
+<div class="desconto">
+    <label for="desconto">Desconto (%)</label>
+    <input type="range" name="desconto" id="%" class="bordas">
+</div>
+
+<div class="div">
+    <label for="peso">Peso (Kg)</label>
+    <input type="number" name="peso" id="Kg" class="bordas">
+</div>
+
+<br>
+<div class="espaço"></div>
+<h3>Datas e horários</h3>
+
+<div class="div">
+
+    <label for="data">Data de lançamento</label>
+    <input type="date" name="dia" id="mes" class="bordas">
+
+</div>
+<div class="div">
+<label for="data de vence">Data de vencimento</label>
+<input type="date" name="dia" id="mes" class="bordas">
+
+</div>
+
+<div class="div">
+<label for="horários"> Horários disponivel</label>
+<input type="time" name="horários" id="disponivel" class="bordas">
+
+</div>
+<br> <br>
+<div class="espaço"></div>
+<h3>Personalização</h3>
+
+<div class="div">
+<label for="cor">Cor do produto</label>
+<input type="color" name="cor" id="cor" >
+</div>
+
+<div class="div">
+<label for="categoria">Categoria do produto</label>
+
+<select name="celecione" id="celecione" class="bordas">
+    <option selected disabled></option>
+<option value="eletronicos">eletrônicos</option>
+<option value="roupas">roupas</option>
+<option value="livro">livros</option>
+<option value="alimento">alimentação</option>
+
+</select>
+
+</div>
+<div class="div">
+<label for="status">Status do produto</label>
+
+<select name="marcar" id="marca" class="bordas">
+    <option selected disabled></option>
+<option value="ativo">ativo</option>
+<option value="inativo">inativo</option>
+<option value="rascunho">rascunho</option>
+<option value="pendente">pendente</option>
+
+</select>
+<br><br>
+
+<div class="espaço"></div>
+<h2>opições e configuração</h2>
+
+<div class="opições">
+    <h3>caracteristica do produto</h3>
+
+<label for="novo">produto novo</label>
+<input type="checkbox" name="in" id="in">
+<br>
+<br>
+<label for="promoção">em promoção</label>
+<input type="checkbox" name="in" id="in">
+<br>
+<br>
+<label for="frete">frete grátis</label>
+<input type="checkbox" name="in" id="id">
+
+</div>
+<br>
+<h3>Prioridade da venda</h3>
+
+<div class="opições">
+
+<label for="alta">Alta Prioridade</label>
+<input type="radio" name="alt" id="alt">
+    <br>
+    <br>
+<label for="baixa">baixa prioridade</label>
+<input type="radio" name="alt" id="baixo">
+<br>
+<br>
+<label for="média">média prioridade</label>
+<input type="radio" name="alt" id="media">
+
+</div>
+
+<br>
+<div class="espaço"></div>
+<h3>Arquivos e documentos</h3>
+<h4>imagem do produto</h4>
+
+
+<div class="">
+
+<label for="Arquivos" class="arquivo">escolher arquivo</label>
+<input type="file" name="arquivo" id="imagem">
+<br>
+<br>
+<label for="pdf" class="arquivo"> manual do produto (PDF)</label>
+<input type="file" name="pdf" id="pdf">
+<br>
+<br>
+<input type="button" value="ENVIAR" class="botao">
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+</form>
+
+</body>
+</html>
