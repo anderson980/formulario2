@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMULÁRIO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <form id="formulario">
+        <div class="principal">
+
+            <div class="cor">
+                <h1>Criar Produto</h1>
+                <p>Preencha todos os campos</p>
+            </div>
+
+            <h3>Dados do Produto</h3>
+
+            <div class="campo">
+                <label for="nome_produto">Nome do produto</label>
+                <input type="text" id="nome_produto" class="bordas">
+            </div>
+
+            <div class="campo">
+                <label for="codigo">Código do produto</label>
+                <input type="number" name="codigo" id="codigo" class="bordas">
+            </div>
+
+            <div class="campo">
+                <label for="email">Email do fornecedor</label>
+                <input type="email" name="email" id="email" class="bordas">
+            </div>
+
+            <div class="campo">
+                <label for="telefone">Telefone de contato</label>
+                <input type="tel" name="telefone" id="telefone" class="bordas">
+            </div>
+
+            <div class="campo">
+                <label for="website">Website do produto</label>
+                <input type="url" name="website" id="website" class="bordas">
+            </div>
+
+            <h3>Preços e quantidades</h3>
+
+            <div class="campo">
+                <label for="preco">Preço (R$)</label>
+                <input type="number" name="preco" id="preco" class="bordas">
+            </div>
+
+            <div class="campo">
+                <label for="estoque">Quantidade em estoque</label>
+                <input type="number" name="quantidade" id="estoque" class="bordas">
+            </div>
+
+            <div class="campo">
+                <label for="desconto">Desconto (%)</label>
+                <input type="range" name="desconto" id="desconto" class="bordas" min="0" max="100" value="0">
+                <span id="valor-desconto">0%</span>
+            </div>
+
+            <div class="campo">
+                <label for="peso">Peso (Kg)</label>
+                <input type="number" name="peso" id="peso" class="bordas">
+            </div>
+
+            <h3>Datas e horários</h3>
+
+            <div class="campo">
+                <label for="data_lancamento">Data de lançamento</label>
+                <input type="date" name="data_lancamento" id="data_lancamento" class="bordas">
+            </div>
+
+            <div class="campo">
+                <label for="data_vencimento">Data de vencimento</label>
+                <input type="date" name="data_vencimento" id="data_vencimento" class="bordas">
+            </div>
+
+            <div class="campo">
+                <label for="horario">Horário disponível</label>
+                <input type="time" name="horario" id="horario" class="bordas">
+            </div>
+
+            <h3>Personalização</h3>
+
+            <div class="campo">
+                <label for="cor">Cor do produto</label>
+                <input type="color" name="cor" id="cor">
+            </div>
+
+            <div class="campo">
+                <label for="categoria">Categoria do produto</label>
+                <select name="categoria" id="categoria" class="bordas">
+                    <option selected disabled>Selecione</option>
+                    <option value="eletronicos">Eletrônicos</option>
+                    <option value="roupas">Roupas</option>
+                    <option value="livros">Livros</option>
+                    <option value="alimentacao">Alimentação</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="status">Status do produto</label>
+                <select name="status" id="status" class="bordas">
+                    <option selected disabled>Selecione</option>
+                    <option value="ativo">Ativo</option>
+                    <option value="inativo">Inativo</option>
+                    <option value="rascunho">Rascunho</option>
+                    <option value="pendente">Pendente</option>
+                </select>
+            </div>
+
+            <h3>Opções e configuração</h3>
+
+            <div class="campo">
+                <h4>Características do produto</h4>
+
+                <label>
+                    <input type="checkbox" name="novo">
+                    Produto novo
+                </label>
+
+                <label>
+                    <input type="checkbox" name="promocao">
+                    Em promoção
+                </label>
+
+                <label>
+                    <input type="checkbox" name="frete">
+                    Frete grátis
+                </label>
+            </div>
+
+            <div class="campo">
+                <h4>Prioridade da venda</h4>
+
+                <label>
+                    <input type="radio" name="prioridade" value="alta">
+                    Alta prioridade
+                </label>
+
+                <label>
+                    <input type="radio" name="prioridade" value="media">
+                    Média prioridade
+                </label>
+
+                <label>
+                    <input type="radio" name="prioridade" value="baixa">
+                    Baixa prioridade
+                </label>
+            </div>
+
+            <h3>Arquivos e documentos</h3>
+
+            <div class="campo">
+                <label for="imagem">Imagem do produto</label>
+                <input type="file" name="imagem" id="imagem">
+
+                <label for="pdf">Manual do produto (PDF)</label>
+                <input type="file" name="pdf" id="pdf">
+            </div>
+
+           <button type="submit" class="botao-enviar">ENVIAR</button>
+        </div>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
